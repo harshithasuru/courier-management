@@ -49,7 +49,7 @@ The main goal was to understand how web applications connect with databases — 
 
 ## 👨‍💻 Author  
 
-**Developed by:** *[Bathula Venkata Mounika]*  
+**Developed by:** *[SURU HARSHITHA]*  
 > A beginner exploring full-stack web development one project at a time.  
 
 ---
